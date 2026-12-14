@@ -1,0 +1,13 @@
+[project]
+name = "drift-shell"
+version = "0.1.0"
+description = "Drift interactive shell and FastAPI backend"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.34.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
